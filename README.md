@@ -1,6 +1,6 @@
 # Manufacturing Production Analytics
 
-A freelance manufacturing analytics project developed using **SQL Server, Power BI, DAX, Power Query, and Python** to transform manufacturing data into an interactive analytics solution
+A freelance manufacturing analytics project developed using **SQL Server, Power BI, DAX, Power Query, and Python** to transform manufacturing data into an interactive analytics solution.
 
 The project focuses on production performance, profitability, quality, procurement, inventory, maintenance, and operational efficiency.
 
